@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Journey</title>
+
+<style>
+a{color: white}
+
+
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    width: 420px;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.logo {
+    font-size: 55px;
+}
+
+h1 {
+    color: #ff6b35;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 15px;
+    border: 2px solid #eee;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #ff6b35;
+}
+
+textarea {
+    resize: none;
+    height: 90px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 20px;
+    background: #ff6b35;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #e85d04;
+    transform: scale(1.03);
+}
+
+.tag {
+    display: inline-block;
+    background: #fff0e6;
+    color: #ff6b35;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo"></div>
+
+    <h1>Pick, its your choice</h1>
+
+    <p>
+        Chose 
+    </p>
+
+    <div>
+        <span class="tag">🍔 Food Lover</span>
+        <span class="tag">🌎 Explorer</span>
+        <span class="tag">🔥 Creator</span>
+    </div>
+
+    <form>
+
+        <input 
+            type="email" 
+            placeholder="📧 Your email address"
+            required
+        >
+
+        <select required>
+            <option value="">🍽️ Your favorite food</option>
+            <option>Pizza </option>
+            <option>Jollof Rice </option>
+            <option>Burger </option>
+            <option>Spageti</option>
+            <option>Soup</option>
+            <option>Shawarma</option>
+        </select>
+
+        <textarea 
+            placeholder="🎯 What is your goal? (Example: eat healthier, learn recipes, discover new foods...)"
+            required
+        ></textarea>
+
+        <button>
+          <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Let go</a>
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
